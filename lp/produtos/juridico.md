@@ -60,40 +60,6 @@ Sem datas: os próximos passos mudam com o que as construtoras pedem.
 
 ---
 
-<!-- seção 3 -->
-
-- Etiqueta: Como pedidos viram produto
-
-### Como pedidos de construtoras viram produto
-
-Vocês disseram...
-
-“Cada filial recebe as citações separada e ninguém tem a visão de todas.”
-
-Então nós...
-
-Vamos trazer as comunicações de todos os CNPJs para um painel só, por obra.
-
-Vocês disseram...
-
-“A comunicação expira em 3 dias úteis e às vezes a gente só descobre depois.”
-
-Então nós...
-
-O WhatsApp vai avisar quando um prazo estiver perto de vencer.
-
-Vocês disseram...
-
-“Dar ciência exige entrar em outro sistema.”
-
-Então nós...
-
-Dar ciência vai virar um clique dentro da ObraFlow, com trilha de quem fez e quando.
-
-[Depoimentos tirados das dores registradas no schedion: validar antes de publicar]
-
----
-
 <!-- seção 4 -->
 
 ### Veja cada prazo antes de vencer

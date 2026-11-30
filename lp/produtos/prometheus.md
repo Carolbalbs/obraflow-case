@@ -58,40 +58,6 @@ Sem datas: os próximos passos mudam com o que as construtoras pedem.
 
 ---
 
-<!-- seção 3 -->
-
-- Etiqueta: Como pedidos viram produto
-
-### Como pedidos de construtoras viram produto
-
-Vocês disseram...
-
-“Para saber o passivo de cada obra eu preciso pedir para o TI tirar um relatório.”
-
-Então nós...
-
-Deixamos os relatórios prontos todo dia de manhã, sobre o dado que a integração da ObraFlow já trouxe do ERP.
-
-Vocês disseram...
-
-“Cada gestor quer o número de um jeito diferente.”
-
-Então nós...
-
-Colocamos o assistente para montar a consulta com você, só leitura e só no seu dado.
-
-Vocês disseram...
-
-“Ninguém confia no número porque ninguém sabe de onde ele veio.”
-
-Então nós...
-
-Todo relatório mostra a fonte e a hora da última atualização.
-
-[Depoimentos tirados das dores registradas no schedion: validar antes de publicar]
-
----
-
 <!-- seção 4 -->
 
 ### Pergunte, veja e compartilhe

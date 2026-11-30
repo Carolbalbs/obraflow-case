@@ -58,40 +58,6 @@ Sem datas: os próximos passos mudam com o que as construtoras pedem.
 
 ---
 
-<!-- seção 3 -->
-
-- Etiqueta: Como pedidos viram produto
-
-### Como pedidos de construtoras viram produto
-
-Vocês disseram...
-
-“Cadastrar um fornecedor novo é um vai e vem de e-mail até alguém lançar no ERP.”
-
-Então nós...
-
-Estamos desenhando o processo de cadastro: pede, aprova e só então cria no Sienge.
-
-Vocês disseram...
-
-“Toda medição recorrente é lançada na mão, todo mês.”
-
-Então nós...
-
-Vamos permitir repetir o processo ou subir em lote por planilha.
-
-Vocês disseram...
-
-“Não dá para saber em que etapa a compra está.”
-
-Então nós...
-
-Cada processo terá a sua tela: quem pediu, quem está fazendo e em que etapa está.
-
-[Depoimentos tirados das dores registradas no schedion: validar antes de publicar]
-
----
-
 <!-- seção 4 -->
 
 ### Padronize cada processo da obra
