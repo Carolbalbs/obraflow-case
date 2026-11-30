@@ -62,40 +62,6 @@ Sem datas: os próximos passos mudam com o que as construtoras pedem.
 
 ---
 
-<!-- seção 3 -->
-
-- Etiqueta: Como pedidos viram produto
-
-### Como pedidos de construtoras viram produto
-
-Vocês disseram...
-
-“A planilha de alçada está desatualizada e ninguém sabe quem aprova acima de R$ 50 mil.”
-
-Então nós...
-
-Levamos a regra para o sistema: centro de custo, tipo de fluxo, CNPJ ou padrão, e a mais específica vence.
-
-Vocês disseram...
-
-“O diretor está em obra até quinta e o pedido fica parado esperando ele abrir o ERP.”
-
-Então nós...
-
-Mandamos a decisão no WhatsApp com fornecedor, valor e regra, e dois botões: aprovar ou reprovar.
-
-Vocês disseram...
-
-“Quando o aprovador sai de férias, as aprovações dele ficam paradas.”
-
-Então nós...
-
-Estamos criando o substituto: quem cobre a ausência vai decidir "em nome de" o titular, com isso registrado na trilha.
-
-[Depoimentos tirados das dores registradas no schedion: validar antes de publicar]
-
----
-
 <!-- seção 4 -->
 
 ### Aprove sem abrir o ERP

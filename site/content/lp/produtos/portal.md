@@ -60,40 +60,6 @@ Sem datas: os próximos passos mudam com o que as construtoras pedem.
 
 ---
 
-<!-- seção 3 -->
-
-- Etiqueta: Como pedidos viram produto
-
-### Como pedidos de construtoras viram produto
-
-Vocês disseram...
-
-“Cada sistema tem um login diferente e ninguém lembra a senha.”
-
-Então nós...
-
-Entramos com o Microsoft ou o Google da construtora: o Portal nunca pede senha.
-
-Vocês disseram...
-
-“Quem não aprova também quer saber em que pé está o pedido.”
-
-Então nós...
-
-Mostramos cada solicitação com a etapa atual, para quem gerencia, audita ou só acompanha.
-
-Vocês disseram...
-
-“Quando alguém sai da empresa, o acesso continua aberto.”
-
-Então nós...
-
-O administrador encerra a sessão na hora, sem esperar o token expirar.
-
-[Depoimentos tirados das dores registradas no schedion: validar antes de publicar]
-
----
-
 <!-- seção 4 -->
 
 ### Acompanhe cada pedido em tempo real

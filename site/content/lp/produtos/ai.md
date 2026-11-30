@@ -60,40 +60,6 @@ Sem datas: os próximos passos mudam com o que as construtoras pedem.
 
 ---
 
-<!-- seção 3 -->
-
-- Etiqueta: Como pedidos viram produto
-
-### Como pedidos de construtoras viram produto
-
-Vocês disseram...
-
-“Eu já uso o ChatGPT o dia inteiro e ainda preciso abrir outro sistema para aprovar.”
-
-Então nós...
-
-Ligamos o seu assistente à ObraFlow pelo MCP: você pergunta e aprova sem trocar de janela.
-
-Vocês disseram...
-
-“Tenho medo de a IA aprovar alguma coisa sozinha.”
-
-Então nós...
-
-Toda ação de escrita pede a sua confirmação explícita, uma por vez.
-
-Vocês disseram...
-
-“Não quero dar para a IA um acesso que eu mesmo não tenho.”
-
-Então nós...
-
-O agente usa a sua identidade: ele nunca pode mais do que você pode no Portal.
-
-[Depoimentos tirados das dores registradas no schedion: validar antes de publicar]
-
----
-
 <!-- seção 4 -->
 
 ### Peça em português e confirme
